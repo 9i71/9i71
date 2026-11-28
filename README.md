@@ -25,7 +25,7 @@
 <div align='center'> 
 
 
- ![]() ![]() ![]()[guns.lol](https://guns.lol/rebs)  ![]() ![]() ![]() ![]() ![]() [quick links](https://txto.eu.org/liz)
+![]()![]() ![]()[strawpage](https://madcoma.straw.page)  ![]() ![]() ![]() ![]() ![]() [guns.lol](https://guns.lol/rebs)  ![]() ![]() ![]() ![]() ![]() [quick links](https://txto.eu.org/liz)
 
 
   ![]() 
