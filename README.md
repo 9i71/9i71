@@ -13,8 +13,7 @@
   </a>
 <br>
  
-<img width="291" height="226" alt="image" src="https://github.com/user-attachments/assets/f2b351ba-f77e-4097-aefb-59d13c51568a" />
-
+<img width="291" height="226" alt="image" src="https://github.com/user-attachments/assets/0217c4ed-14a1-4fa3-9fb9-32285a04b8bb" />
 
 
 <br>
