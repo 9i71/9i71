@@ -10,18 +10,16 @@
     
 <br>
  
-<img width="271" height="246" alt="image" src="https://github.com/user-attachments/assets/85b8f38e-e576-4006-b41c-e1e4aad8b011" />
+<img width="99" height="56" alt="stamp (1)" src="https://github.com/user-attachments/assets/4a1ed295-404b-4260-bb16-7c6b27ea42e7" /> <img width="99" height="56" alt="stamp" src="https://github.com/user-attachments/assets/0cf0116d-5f83-4b41-a344-97dcb24585d6" />
 
 
-<br>
-<br>
 
 
 
 <div align='center'> 
 
 
-![]()![]() ![]()[click me, i'm not malware](https://guns.lol/rebs)  ![]() ![]() ![]() ![]() ![]()
+![]() ![]()![]()![]()![]()![]() ![]() ![]() ![]()![]() ![]()[click me, i'm not malware](https://guns.lol/rebs)  ![]() ![]() ![]() ![]() ![]()
 
   ![]() 
    ![]()
